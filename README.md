@@ -19,7 +19,7 @@
 ‎ <!-- invisible space -->
 <h2 align="center">My Skills 🌱</h2>
 
-### Programming Languages
+### Programming Languages (Y HTML)
 ![BadBunny](https://img.shields.io/badge/-Python-S?style=for-the-badge&logo=python&labelColor=%23000000&color=%230082FC)
 ![Ceviche](https://img.shields.io/badge/-HTML-E?style=for-the-badge&logo=html5&labelColor=%23000000&color=%23E34F26)
 ![InkaCola](https://img.shields.io/badge/-CCS-B?style=for-the-badge&logo=css&labelColor=%23000000&color=%237A3DB8)
